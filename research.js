@@ -69,7 +69,7 @@
 
   function render(ds, X) {
     const { esc, head, DEMO_LABEL, S } = X;
-    let h = head('Page 05', 'Research &amp; Methodology', 'The academic and operational foundation of the project.');
+    let h = head('Page 05', 'Research &amp; Methodology', 'The academic and operational basis of this project.');
     h += '<article class="paper">';
     h += '<p class="eyebrow" style="margin-bottom:6px">Research title</p><h2 style="border:0;margin:0 0 4px;padding:0;font-size:30px">From Inventory Visibility to Retrieval Efficiency: Analyzing the Operational Value of Inventory Data in Apparel and Costume Management</h2>';
     h += '<p class="eyebrow" style="margin:24px 0 0">Central research question</p><p class="rq">How can existing inventory data and standardized location-tracking systems be used to improve item retrieval efficiency, inventory visibility, and operational decision-making in apparel and costume environments?</p>';
