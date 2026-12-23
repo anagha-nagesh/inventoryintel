@@ -600,6 +600,7 @@
   }
   document.addEventListener('dragover', e => e.preventDefault());
   document.addEventListener('drop', e => { e.preventDefault(); const f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]; if (f) { S.impError = null; readFile(f); } });
+useDemo();
   window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
   document.addEventListener('DOMContentLoaded', render);
   if (document.readyState !== 'loading') render();
